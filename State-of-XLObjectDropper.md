@@ -10,7 +10,6 @@ This is just a simple list of the state of various functionality.
 ## Needs More Work
 ### Object Movement
   * Lock Cam (right stick for rotation is locked, but left stick still moves camera with item).
-  * Bottom Row Buttons (Options/Object Menu/Quick Menu) toggle pressed state when A is pressed
   * Ground Tracking - When enabled, need to add some logic to prevent the position jumping if you pass through a floor.
 ### Object Selection
   * Item Previews need to have a transparent/solid color background, not a skybox background.
