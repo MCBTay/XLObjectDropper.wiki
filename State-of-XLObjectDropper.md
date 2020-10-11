@@ -11,7 +11,6 @@ This is just a simple list of the state of various functionality.
   * Ground Tracking - When enabled, need to add some logic to prevent the position jumping if you pass through a floor.
 ### Object Selection
   * Item Previews need to have a transparent/solid color background, not a skybox background.
-  * Need to actually sort the items into their respective categories. (requires items to be tagged to actually work, but I can implement it on my end).
   * Have a small perf issue with lots of items in a single category.  Potentially virtualize the list?  Or is it just with the way I'm loading all the assets up front?
   * UI Sound only plays when changing categories if that category has items.
 ### Options
