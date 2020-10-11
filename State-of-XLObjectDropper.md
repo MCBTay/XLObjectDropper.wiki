@@ -3,8 +3,6 @@ This is just a simple list of the state of various functionality.
 ## Doesn't Work at All
 ### Options
   * Sensitivity Slider
-  * Show Grid - Should be implemented, but I've currently busted it with some changes I've made to options.
-  * Invert Cam Control - Should be implemented, but I've currently busted it with some changes I've made to options.
 * Placement - Duplicate (long press of A)
 
 ## Needs More Work
