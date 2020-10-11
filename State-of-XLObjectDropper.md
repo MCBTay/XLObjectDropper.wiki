@@ -18,4 +18,3 @@ This is just a simple list of the state of various functionality.
   * Needs UI selection sound when changing selected item, and when toggling values.
 ### Object Edit
   * List doesn't scroll
-  * Two general sections show up for most items?
