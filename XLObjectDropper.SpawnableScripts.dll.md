@@ -6,4 +6,8 @@ Here are some details about each script:
     * `MenuText` - This field allows you to have a more user friendly name in the menu without having to rename your objects in your Unity Project.
     * `Type` - This is an enumerated list that matches the categories you see in the Object Selection window.  Use this to dictate which category your object should appear in.
 * `XLStyleGroupController.cs` - 
-* `XLStyleController.cs` - 
+* `XLStyleController.cs`
+  * Use this script to dictate if an item with multiple styles should be displayed in the Object Selection Menu, as well as user friendly names for the style and substyle.  Style and Substyle are both displayed in the Edit Object view.
+    * `ShowInObjectSelection` - **FINISH ME**
+    * `Style` - **FINISH ME**
+    * `SubStyle` - **FINISH ME**
