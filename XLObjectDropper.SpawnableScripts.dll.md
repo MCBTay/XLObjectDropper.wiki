@@ -4,7 +4,7 @@ Here are some details about each script:
 * `XLCategoryController.cs`
   * Use this script to categorize your assets on the menu.  By default, objects will go into the "Other" category.  However, if you attach this script to your prefab, you two fields you can set:
     * `MenuText` - This field allows you to have a more user friendly name in the menu without having to rename your objects in your Unity Project.
-    * `Type` - This is an enumerated list that matches the categories you see in the Object Selection window.  Use this to dictate which category your object should appear in.
+    * `Type` - This is an enumerated list that matches the categories you see in the `Object Selection Menu`.  Use this to dictate which category your object should appear in.
 * `XLStyleGroupController.cs`
   * Use this script to tell XL Object Dropper that you have a group of items that you want to be considered as one item with several different "styles".  this is to be used in conjunction with `XLStyleController.cs`.  Create an empty game object, and attach this script to it.  Then you can set the following property:
     * `Objects` - This is a list of GameObjects that make up a "style group".  We expect that all of the items defined here will have `XLStyleController.cs` attached to them. **FINISH ME**
