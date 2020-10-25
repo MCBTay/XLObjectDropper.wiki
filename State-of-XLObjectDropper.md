@@ -3,8 +3,6 @@ This is just a simple list of the state of various functionality.
 ## Doesn't Work at All
 ### Options
 * Sensitivity Slider
-### Placement
-* Duplicate (long press of A)
 
 ## Needs More Work
 ### Object Movement
