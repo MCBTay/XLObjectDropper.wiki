@@ -1,9 +1,5 @@
 This is just a simple list of the state of various functionality.
 
-## Doesn't Work at All
-### Options
-* Sensitivity Slider
-
 ## Needs More Work
 ### Object Movement
   * Lock Cam (right stick for rotation is locked, but left stick still moves camera with item).
