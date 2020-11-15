@@ -1,3 +1,4 @@
+* [Home](https://github.com/SqueegeeDino/XLObjectDropper/wiki)
 * [Controls](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Controls)
 * Menus
   * [Object Edit Menu](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Object-Edit-Menu)
