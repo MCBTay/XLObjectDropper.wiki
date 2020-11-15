@@ -1,1 +1,3 @@
-Describe Options Menu
+* **Sensitivity** - 
+* **Invert Cam Control** - 
+* **Show Grid** - 
