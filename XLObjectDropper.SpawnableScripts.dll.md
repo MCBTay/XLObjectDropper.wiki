@@ -9,7 +9,7 @@ Here are some details about each script:
     * `Type` - This is an enumerated list that matches the categories you see in the `Object Selection Menu`.  Use this to dictate which category your object should appear in.
 * `XLStyleGroupController.cs`
   * Use this script to tell XL Object Dropper that you have a group of items that you want to be considered as one item with several different "styles".  this is to be used in conjunction with `XLStyleController.cs`.  Create an empty game object, and attach this script to it.  Then you can set the following property:
-    * `Objects` - This is a list of GameObjects that make up a "style group".  We expect that all of the items defined here will have `XLStyleController.cs` attached to them. **FINISH ME**
+    * `Objects` - This is a list of GameObjects that make up a "style group".  We expect that all of the items defined here will have `XLStyleController.cs` attached to them.
 * `XLStyleController.cs`
   * Use this script to dictate if an item with multiple styles should be displayed in the `Object Selection Menu`, as well as user friendly names for the `Style` and `SubStyle`.  `Style` and `SubStyle` are both displayed in the `Object Edit Menu`.  If both are present, you will see `Style / SubStyle` as the name underneath the style.  If only `Style` is present, you will see `Style`.
     * `ShowInObjectSelection` - A toggle to indicate you want this item to display in the `Object Selection Menu`.  We're only expecting you to have one item with this set to `true` in each "style group".
