@@ -8,7 +8,5 @@ This is just a simple list of the state of various functionality.
 ### Object Selection
   * Item Previews need to have a transparent/solid color background, not a skybox background.
   * Have a small perf issue with lots of items in a single category.  Potentially virtualize the list?  Or is it just with the way I'm loading all the assets up front?
-### Options
-  * Needs UI selection sound when changing selected item, and when toggling values.
 ### Object Edit
   * List doesn't scroll
