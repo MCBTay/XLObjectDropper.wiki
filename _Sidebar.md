@@ -4,6 +4,5 @@
   * [Options Menu](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Options-Menu)
   * [Object Selection Menu](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Object-Selection-Menu)
   * [Quick Menu](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Quick-Menu)
-* Creating Assets
-  * [Creating Assets for XL Object Dropper](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Creating-Assets-for-XL-Object-Dropper)
-  * [XLObjectDropper.SpawnableScripts.dll](https://github.com/SqueegeeDino/XLObjectDropper/wiki/XLObjectDropper.SpawnableScripts.dll)
+* [Creating Assets for XL Object Dropper](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Creating-Assets-for-XL-Object-Dropper)
+* [XLObjectDropper.SpawnableScripts.dll](https://github.com/SqueegeeDino/XLObjectDropper/wiki/XLObjectDropper.SpawnableScripts.dll)
