@@ -1,1 +1,0 @@
-Here's some info about creating assets for XL Object Dropper
