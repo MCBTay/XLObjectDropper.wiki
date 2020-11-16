@@ -1,7 +1,7 @@
 Object Movement Mode is the default mode when entering XLObjectDropper and generally the mode you'll spend most time in.
 
-* **Select** - Opens the Options Menu.
-* **Start** - Opens the Object Selection Menu.  Long pressing opens the Quick Menu.
+* **Select** - Opens the [Options Menu](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Options-Menu).
+* **Start** - Opens the [Object Selection Menu](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Object-Selection-Menu).  Long pressing opens the [Quick Menu](https://github.com/SqueegeeDino/XLObjectDropper/wiki/Quick-Menu).
 
 #### Triggers
 * **LT/L2** - Zooms the camera in.
