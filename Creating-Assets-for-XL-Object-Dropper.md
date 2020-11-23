@@ -37,7 +37,7 @@ Begin by navigating to the `Configure` window in the `AssetBundle Browser`, at w
 
 Once you have dragged your prefab GameObject into the `Configure` section, navigate to the `Build` tab, confirm you have the same settings and press `build`.
 
-[![Build your AssetBundle](https://imgur.com/a/Y5AzF7m "Build your AssetBundle")](https://imgur.com/a/Y5AzF7m "Build your AssetBundle")
+[![Build your AssetBundle](https://i.imgur.com/v8bJubZ.png "Build your AssetBundle")](https://i.imgur.com/v8bJubZ.png "Build your AssetBundle")
 
 The build may take a while depending on your computer and what your prefab GameObject is. Once the build has finished open your file explorer  and navigate to `Your unity projcet location\Assetbundles\StandaloneWindows\`
 
