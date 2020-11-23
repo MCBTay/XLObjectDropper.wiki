@@ -1,5 +1,6 @@
 * **Sensitivity** - A slider that gives you some control over the movement sensitivity.  Currently tied to object movement, object scaling, and object rotation.
-* **Invert Cam Control** - Inverts the Y axis for the camera in Object Movement Mode.
+* **Invert Cam Control (Y Axis)** - Inverts the Y axis for the camera in Object Movement Mode.
+* **Invert Cam Control (X Axis)** - Inverts the X axis for the camera in Object Movement Mode.
 * **Show Grid** - Shows a 3D grid that moves with the cursor.  This could be helpful for those trying to line things up exactly.
 * **Undo** - Performs an undo.  Currently supported events are `Object Placed`, `Object Deleted`, `Object Scale And Rotate`, and `Clear All`.  Suggest more!
 * **Redo** - Performs a redo.  Currently supported events are `Object Placed`, `Object Deleted`, `Object Scale And Rotate`, and `Clear All`.  Suggest more!
