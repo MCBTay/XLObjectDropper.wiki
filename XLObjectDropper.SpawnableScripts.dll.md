@@ -1,6 +1,6 @@
 `XLObjectDropper.SpawnableScripts.dll` is an assembly that contains a few scripts for asset creators to get the most out of creating assets for `XL Object Dropper`.  These script names are all prefixed with `XL` such that they're easier to find in the Unity Editor.  This assembly is loaded by `XL Object Dropper` at runtime, so no need to worry about delivering this script with your assets. 
 
-**NOTE:** Use of these scripts is 100% optional and **not** required to put your assets into `XL Object Dropper`.  They simply just allow a little flexibility for creators to have some control over how their objects interact with the mod.
+**NOTE:** Use of these scripts is 100% optional and **not** required to put your assets into `XL Object Dropper`.  They simply allow a little flexibility for creators to have some control over how their objects interact with the mod.
 
 Here are some details about each script:
 * `XLCategoryController.cs`
